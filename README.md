@@ -66,17 +66,27 @@
 - 每周进行代码检查和项目复盘。
 - 所有学习成果提交到 GitHub。
 
-## 7. 当前进度
+## 7. 学习进度与交付成果
 
-- [ ] 第 1 周：Python + FastAPI
-- [ ] 第 2 周：React + FastAPI 全栈联调
-- [ ] 第 3 周：LLM 应用开发
-- [ ] 第 4 周：RAG 知识库
-- [ ] 第 5 周：Tool Calling + Agent
-- [ ] 第 6 周：LangGraph 工作流
-- [ ] 第 7 周：工程化与部署
-- [ ] 第 8 周：项目完善与面试准备
+| 周次 | 学习内容 | 状态 | 交付报告 |
+|---|---|---|---|
+| Week 01 | Python + FastAPI | ⬜ 未开始 | [查看报告](progress/weekly/week-01.md) |
+| Week 02 | React + FastAPI 全栈 | ⬜ 未开始 | [查看报告](progress/weekly/week-02.md) |
+| Week 03 | LLM 应用开发 | ⬜ 未开始 | [查看报告](progress/weekly/week-03.md) |
+| Week 04 | RAG 知识库 | ⬜ 未开始 | [查看报告](progress/weekly/week-04.md) |
+| Week 05 | Tool Calling + Agent | ⬜ 未开始 | [查看报告](progress/weekly/week-05.md) |
+| Week 06 | LangGraph 工作流 | ⬜ 未开始 | [查看报告](progress/weekly/week-06.md) |
+| Week 07 | 工程化与部署 | ⬜ 未开始 | [查看报告](progress/weekly/week-07.md) |
+| Week 08 | 项目完善与面试 | ⬜ 未开始 | [查看报告](progress/weekly/week-08.md) |
 
+状态说明：
+
+- ⬜ 未开始
+- 🟡 进行中
+- 🟠 部分完成
+- ✅ 已完成
+
+**注意：** 只有满足本周验收标准、并有代码和测试证据的阶段，才能标记为已完成。
 ***
 
 **执行方式：** 按照每周任务推进，每周完成后检查代码、功能和验收结果，再进入下一阶段。
