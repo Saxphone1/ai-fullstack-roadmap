@@ -1,1 +1,37 @@
+# Environment and secrets
 .env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+.vite/
+coverage/
+
+# Logs and runtime data
+*.log
+*.sqlite3
+*.db
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
